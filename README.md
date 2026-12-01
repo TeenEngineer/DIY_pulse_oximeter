@@ -9,14 +9,15 @@ About assembling the PCB, I am going to order from Aivon(cuz JLCPCB doesn't offe
 # Schematic, PCB
 You can view the schematic and PCB layout **[here](https://kicanvas.org/?repo=https://github.com/TeenEngineer/DIY_pulse_oximeter)**
 **OR**
-Here is a schematic
-<img width="1146" height="792" alt="2026-09-06_19-49-08" src="https://github.com/user-attachments/assets/b32bd15c-fe72-4bb7-82fc-7e517e7aac4a" />
+Here is the schematic
+<img width="929" height="645" alt="2026-12-01_22-52-13" src="https://github.com/user-attachments/assets/47e9eb0d-372d-4e24-8c61-0588a2642e54" />
+
 
 # PCB
 This is the current layout(in 3D):
 
-<img width="610" height="285" alt="2026-09-06_19-50-29" src="https://github.com/user-attachments/assets/a0161581-898f-4a24-b154-9a96d93d44e1" />
-<img width="615" height="285" alt="2026-09-06_19-50-55" src="https://github.com/user-attachments/assets/e320389b-9c57-4734-9f95-51a8844683de" />
+<img width="648" height="293" alt="2026-12-01_22-50-20" src="https://github.com/user-attachments/assets/f53e8011-c252-46fb-92f2-6289b7a413e7" />
+<img width="616" height="293" alt="2026-12-01_22-50-56" src="https://github.com/user-attachments/assets/f147b277-feb3-4cb8-9680-34124af74526" />
 
 # BOM
 |Name                                                                  |Price                   |
