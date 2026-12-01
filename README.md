@@ -7,7 +7,7 @@ The device uses MAX30102 to measure pulse and SpO2, and the microcontroller is A
 About assembling the PCB, I am going to order from Aivon(cuz JLCPCB doesn't offer PCBA in my country)
 
 # Schematic, PCB
-You can view the schematic and PCB layout **[here](https://kicanvas.org/?repo=https://github.com/TeenEngineer/DIY_pulse_oximeter)**
+You can view the schematic and PCB layout **[here](https://kicanvas.org/?repo=[https://github.com/TeenEngineer/DIY_pulse_oximeter](https://github.com/TeenEngineer/DIY_pulse_oximeter/tree/main/PCB))**
 **OR**
 Here is the schematic
 <img width="929" height="645" alt="2026-12-01_22-52-13" src="https://github.com/user-attachments/assets/47e9eb0d-372d-4e24-8c61-0588a2642e54" />
