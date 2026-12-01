@@ -20,10 +20,11 @@ This is the current layout(in 3D):
 <img width="616" height="293" alt="2026-12-01_22-50-56" src="https://github.com/user-attachments/assets/f147b277-feb3-4cb8-9680-34124af74526" />
 
 # BOM
-|Name                                                                  |Price                   |
-|----------------------------------------------------------------------|------------------------|
-|Bare PCBs 5pcs                                                        |5$                      |
-|PCB Assembly for 5pcs                                                 |36$                     |
-|Shipping(Fedex, the only cheap option)                                |0$(First order discount)|
-|0.49" 64x32 OLED screen(https://ali.click/3mfuk1f, including shipping)|2.68$                   |
-|Total                                                                 |44$(in case price of oled goes up                |
+|Name                                                                  |Price |
+|----------------------------------------------------------------------|------|
+|Bare PCBs 5pcs                                                        |$5    |
+|PCB Shipping                                                          |$12   |
+|0.49" 64x32 OLED screen(https://ali.click/3mfuk1f, including shipping)|$2.8  |
+|ESP32-C3 SuperMini(https://ali.click/5uyzs1d, including shipping)     |$5.07 |
+|MAX30102 Breakout Board(https://ali.click/24zzs1i, including shipping)|$1.56 |
+|Total                                                                 |$26.97|
