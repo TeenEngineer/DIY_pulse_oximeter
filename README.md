@@ -12,9 +12,8 @@ Here is the schematic
 
 # PCB
 This is the current layout(in 3D):
-
-<img width="648" height="293" alt="2026-12-01_22-50-20" src="https://github.com/user-attachments/assets/f53e8011-c252-46fb-92f2-6289b7a413e7" />
-<img width="616" height="293" alt="2026-12-01_22-50-56" src="https://github.com/user-attachments/assets/f147b277-feb3-4cb8-9680-34124af74526" />
+<img width="636" height="329" alt="2026-12-02_22-44-50" src="https://github.com/user-attachments/assets/7acabe19-d4c4-454e-8c85-b0e14287634e" />
+<img width="605" height="276" alt="2026-12-02_22-45-05" src="https://github.com/user-attachments/assets/8026de00-971b-443c-b475-d6c20041d02b" />
 
 # BOM
 |Name                                                                                       |Pcs|Price |
