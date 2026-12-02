@@ -29,4 +29,4 @@ This is the current layout(in 3D):
 |4.7uF capacitor(https://www.lcsc.com/product-detail/C8032.html?s_z=n_q_CL10A475KQ8NNNC)    |10 |$0.13 |
 |1uF capacitor(https://www.lcsc.com/product-detail/C2169508.html?s_z=n_q_C0603C105K9RACAUTO)|10 |$0.58 |
 |LCSC shipping                                                                              |1  |$12.49|
-|Total                                                                                      |   |$26.97|
+|Total                                                                                      |   |$40.47|
