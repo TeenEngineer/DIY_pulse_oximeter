@@ -561,7 +561,7 @@
 			)
 		)
 		(property "Value" "Conn_01x04_Socket"
-			(at 0 10.39 90)
+			(at -1.4 3.72 180)
 			(layer "F.Fab")
 			(uuid "e7ce505f-5e07-41a3-9b79-4e1b7b5991aa")
 			(effects
@@ -1373,7 +1373,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Socket"
-			(at 1.25 3.4 0)
+			(at 1.3 2.8 0)
 			(layer "F.Fab")
 			(uuid "4aa922d0-effb-4f53-9b83-f8d60c2b7cb8")
 			(effects
@@ -3234,16 +3234,89 @@
 		)
 		(embedded_fonts no)
 	)
-	(gr_rect
-		(start 75 85)
-		(end 140 114.1)
+	(gr_line
+		(start 140 112.1)
+		(end 140 87)
 		(stroke
 			(width 0.2)
 			(type solid)
 		)
-		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "b0b6096f-83af-4747-893f-90cf39939214")
+		(uuid "1aa0324f-83f8-461a-86a9-5d400beb9831")
+	)
+	(gr_arc
+		(start 75 87)
+		(mid 75.585786 85.585786)
+		(end 77 85)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3934fd9d-01d0-4663-b328-c4c6c295dd11")
+	)
+	(gr_line
+		(start 77 114.1)
+		(end 138 114.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3b3563c4-ae08-4533-a76a-6724f7188fb2")
+	)
+	(gr_arc
+		(start 140 112.1)
+		(mid 139.414214 113.514214)
+		(end 138 114.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4dac92df-14a2-4a4a-aa85-a5fde7754368")
+	)
+	(gr_line
+		(start 138 85)
+		(end 77 85)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a0acd5b1-a7aa-43c0-8c34-70674a0e9d5e")
+	)
+	(gr_arc
+		(start 138 85)
+		(mid 139.414214 85.585786)
+		(end 140 87)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "bd382752-7d5f-47e2-b1c7-d11115de2603")
+	)
+	(gr_line
+		(start 75 87)
+		(end 75 112.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f942a412-f5dd-4d2f-92d8-087f335efb8a")
+	)
+	(gr_arc
+		(start 77 114.1)
+		(mid 75.585786 113.514214)
+		(end 75 112.1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ffbab9f5-cc6f-4ef4-ae61-25b50b19522d")
 	)
 	(gr_text "Pulse Oximeter\nby @Teen_Engineer"
 		(at 98 95.2 0)
