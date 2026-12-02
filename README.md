@@ -8,8 +8,7 @@ The device uses MAX30102 breakout board(for easy drop in soldering) to measure p
 You can view the schematic and PCB layout **[here](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FTeenEngineer%2FDIY_pulse_oximeter%2Ftree%2Fmain%2FPCB)**
 **OR**
 Here is the schematic
-<img width="929" height="645" alt="2026-12-01_22-52-13" src="https://github.com/user-attachments/assets/47e9eb0d-372d-4e24-8c61-0588a2642e54" />
-
+<img width="1149" height="782" alt="2026-12-02_22-32-30" src="https://github.com/user-attachments/assets/783d522c-99ed-4dfe-8db7-fbc14eeb9d41" />
 
 # PCB
 This is the current layout(in 3D):
