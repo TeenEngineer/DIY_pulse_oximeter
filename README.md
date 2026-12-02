@@ -12,6 +12,7 @@ Here is the schematic
 
 # PCB
 This is the current layout(in 3D):
+
 <img width="636" height="329" alt="2026-12-02_22-44-50" src="https://github.com/user-attachments/assets/7acabe19-d4c4-454e-8c85-b0e14287634e" />
 <img width="605" height="276" alt="2026-12-02_22-45-05" src="https://github.com/user-attachments/assets/8026de00-971b-443c-b475-d6c20041d02b" />
 
