@@ -3,4 +3,5 @@
   (lib (name "tp4056")(type "KiCad")(uri "${KIPRJMOD}/tp4056.pretty")(options "")(descr ""))
   (lib (name "esp32c3")(type "KiCad")(uri "${KIPRJMOD}/esp32c3.pretty")(options "")(descr ""))
   (lib (name "MAX30102_board")(type "KiCad")(uri "${KIPRJMOD}/MAX30102_board.pretty")(options "")(descr ""))
+  (lib (name "ap2112k")(type "KiCad")(uri "${KIPRJMOD}/ul_AP2112K-3-3TRG1/KiCADv6/footprints.pretty")(options "")(descr "AP2112K-3.3 LDO (Ultra Librarian)"))
 )

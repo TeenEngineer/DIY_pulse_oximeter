@@ -32,9 +32,10 @@ This is the current layout(in 3D):
 |ESP32-C3 SuperMini(https://ali.click/5uyzs1d, including shipping)                          |1  |$5.07 |
 |MAX30102 Breakout Board(https://ali.click/24zzs1i, including shipping)                     |1  |$1.56 |
 |1100 mAh li-po 103035 battery(https://ali.click/bo0mu10, including shipping)               |1  |$9.1  |
-|TP4056 breakout board(https://ali.click/gt0mu1f,including shipping)                        |1  |$3.5  |
+|TP4056 breakout board(https://ali.click/gt0mu1f, including shipping)                       |1  |$3.5  |
 |AP2112K-3.3TRG1(https://www.lcsc.com/product-detail/C51118.html?s_z=n_q_AP2112K-3.3TRG1)   |5  |$0.84 |
 |4.7uF capacitor(https://www.lcsc.com/product-detail/C8032.html?s_z=n_q_CL10A475KQ8NNNC)    |10 |$0.13 |
 |1uF capacitor(https://www.lcsc.com/product-detail/C2169508.html?s_z=n_q_C0603C105K9RACAUTO)|10 |$0.58 |
-|LCSC shipping                                                                              |1  |$12.49|
-|Total                                                                                      |   |$40.47|
+|A tiny button(https://www.lcsc.com/product-detail/C221694.html)                            |1  |$2.36 |
+|LCSC shipping                                                                              |1  |$14   |
+|Total                                                                                      |   |$56.94|

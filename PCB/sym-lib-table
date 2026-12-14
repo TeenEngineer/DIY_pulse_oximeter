@@ -4,4 +4,5 @@
   (lib (name "esp32c3")(type "KiCad")(uri "${KIPRJMOD}/esp32c3.kicad_sym")(options "")(descr ""))
   (lib (name "ESP32-C3_SUPERMINI_TH")(type "KiCad")(uri "${KIPRJMOD}/esp32c3.pretty/ESP32-C3_SUPERMINI_TH.kicad_sym")(options "")(descr ""))
   (lib (name "max30102_board")(type "KiCad")(uri "${KIPRJMOD}/max30102_board.kicad_sym")(options "")(descr ""))
+    (lib (name "2026-08-30_18-10-11")(type "KiCad")(uri "${KIPRJMOD}/ul_AP2112K-3-3TRG1/KiCADv6/2026-08-30_18-10-11.kicad_sym")(options "")(descr "AP2112K-3.3 LDO (Ultra Librarian)"))
 )
