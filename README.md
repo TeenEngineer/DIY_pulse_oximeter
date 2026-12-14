@@ -5,8 +5,8 @@ Hello! I made this project just as a way to make medical equipment with cheaper 
 # Description
 The device uses MAX30102 breakout board(for easy drop in soldering) to measure pulse and SpO2, and the microcontroller is ESP32-C3 which offers Wi-Fi and Bluetooth capabilities that I will need because I'm planning to make an app for it too! This thing has a TP4056 charging board to just drop it in and solder it, and AP2112K-3.3 for regulating and supplying 3.3 volts to the circuit.
 
-# Enclosure
-About the enclosure, it's planned(I am not sure about the dimensions of the final product, so I will make the enclosure later)
+# Enclosure & Code
+About the enclosure, it's planned(I am not sure about the dimensions of the final product, so I will make the enclosure later). And the firmware in the repo is an example and might not work properly. The firmware will get updated as soon as I get my hands on the PCB and parts
 
 # Usage
 You should press a button that wakes up the esp32 from sleep to take the reading. You put your finger on top of the sensor, and wait until the readings are shown on the display. That's it. After some time, the device should go to sleep by itself.
