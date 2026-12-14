@@ -157,3 +157,8 @@ unused libs/ul_FS8205A/readme.txt
 .old/unused libs/ul_FS8205A/readme.txt
 .old/pulse oximeter_old.kicad_sch
 .old/pulse oximeter_old.kicad_pcb
+*.bak
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
