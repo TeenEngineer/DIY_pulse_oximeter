@@ -1,0 +1,159 @@
+/pulse oximeter-backups
+/pulse oximeter
+/PCB/pulse oximeter-backups
+ATMEGA328P-AU/ATMEGA328P-AU.kicad_sym
+ATMEGA328P-AU/ATMEGA328P-AU.step
+ATMEGA328P-AU/atmega328p.pretty/QFP80P900X900X120-32N.kicad_mod
+ATMEGA328P-AU/how-to-import.htm
+ATMEGA328P-AU/QFP80P900X900X120-32N.kicad_mod
+CH340C.pretty/SOIC127P600X180-16N.kicad_mod
+CH340C.pretty/Untitled.kicad_mod
+CH340C/CH340C.kicad_sym
+CH340C/CH340C.step
+CH340C/how-to-import.htm
+CH340C/SOIC127P600X180-16N.kicad_mod
+MAX30102EFD_.pretty/PSON80P330X560X165-14N.kicad_mod
+MAX30102EFD_/how-to-import.htm
+MAX30102EFD_/MAX30102EFD_.kicad_sym
+MAX30102EFD_/MAX30102EFD_.step
+MAX30102EFD_/PSON80P330X560X165-14N.kicad_mod
+ul_FS8205A/ImportGuides.html
+ul_FS8205A/KiCADv6/2026-08-30_17-55-17.kicad_sym
+ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP-L.kicad_mod
+ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP-M.kicad_mod
+ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP.kicad_mod
+ul_FS8205A/KiCADv6/ImportGuide.html
+ul_FS8205A/readme.txt
+unused libs/ATMEGA328P-AU/ATMEGA328P-AU.kicad_sym
+unused libs/ATMEGA328P-AU/ATMEGA328P-AU.step
+unused libs/ATMEGA328P-AU/atmega328p.pretty/QFP80P900X900X120-32N.kicad_mod
+unused libs/ATMEGA328P-AU/how-to-import.htm
+unused libs/ATMEGA328P-AU/QFP80P900X900X120-32N.kicad_mod
+unused libs/CH340C.pretty/SOIC127P600X180-16N.kicad_mod
+unused libs/CH340C.pretty/Untitled.kicad_mod
+unused libs/CH340C/CH340C.kicad_sym
+unused libs/CH340C/CH340C.step
+unused libs/CH340C/how-to-import.htm
+unused libs/CH340C/SOIC127P600X180-16N.kicad_mod
+unused libs/MAX30102EFD_.pretty/PSON80P330X560X165-14N.kicad_mod
+unused libs/MAX30102EFD_/how-to-import.htm
+unused libs/MAX30102EFD_/MAX30102EFD_.kicad_sym
+unused libs/MAX30102EFD_/MAX30102EFD_.step
+unused libs/MAX30102EFD_/PSON80P330X560X165-14N.kicad_mod
+unused libs/ul_FS8205A/ImportGuides.html
+unused libs/ul_FS8205A/KiCADv6/2026-08-30_17-55-17.kicad_sym
+unused libs/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP-L.kicad_mod
+unused libs/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP-M.kicad_mod
+unused libs/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP.kicad_mod
+unused libs/ul_FS8205A/KiCADv6/ImportGuide.html
+unused libs/ul_FS8205A/readme.txt
+.old/pulse oximeter-backups/pulse oximeter-2026-09-04_224644.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-04_225328.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-06_190736.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-06_191352.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-06_192309.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-06_192923.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-06_193808.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-08_205844.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-08_211008.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-08_211851.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-08_213152.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-08_213901.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-09_214745.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-09_215810.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-09_220422.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-09_221018.zip
+.old/pulse oximeter-backups/pulse oximeter-2026-09-09_221703.zip
+.old/pulse oximeter/ams1117.pretty/AMS1117-3.3.kicad_mod
+.old/pulse oximeter/ATMEGA328P-AU/ATMEGA328P-AU.kicad_sym
+.old/pulse oximeter/ATMEGA328P-AU/ATMEGA328P-AU.step
+.old/pulse oximeter/ATMEGA328P-AU/atmega328p.pretty/QFP80P900X900X120-32N.kicad_mod
+.old/pulse oximeter/ATMEGA328P-AU/how-to-import.htm
+.old/pulse oximeter/ATMEGA328P-AU/QFP80P900X900X120-32N.kicad_mod
+.old/pulse oximeter/CH340C.pretty/SOIC127P600X180-16N.kicad_mod
+.old/pulse oximeter/CH340C.pretty/Untitled.kicad_mod
+.old/pulse oximeter/CH340C/CH340C.kicad_sym
+.old/pulse oximeter/CH340C/CH340C.step
+.old/pulse oximeter/CH340C/how-to-import.htm
+.old/pulse oximeter/CH340C/SOIC127P600X180-16N.kicad_mod
+.old/pulse oximeter/fp-info-cache
+.old/pulse oximeter/fp-lib-table
+.old/pulse oximeter/MAX30102EFD_.pretty/PSON80P330X560X165-14N.kicad_mod
+.old/pulse oximeter/MAX30102EFD_/how-to-import.htm
+.old/pulse oximeter/MAX30102EFD_/MAX30102EFD_.kicad_sym
+.old/pulse oximeter/MAX30102EFD_/MAX30102EFD_.step
+.old/pulse oximeter/MAX30102EFD_/PSON80P330X560X165-14N.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-30_235908.zip
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/_autosave-pulse oximeter.kicad_pcb
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ATMEGA328P-AU/ATMEGA328P-AU.kicad_sym
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ATMEGA328P-AU/atmega328p.pretty/QFP80P900X900X120-32N.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ATMEGA328P-AU/QFP80P900X900X120-32N.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/CH340C.pretty/SOIC127P600X180-16N.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/CH340C.pretty/Untitled.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/CH340C/CH340C.kicad_sym
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/CH340C/SOIC127P600X180-16N.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/fp-lib-table
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/MAX30102EFD_.pretty/PSON80P330X560X165-14N.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/MAX30102EFD_/MAX30102EFD_.kicad_sym
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/MAX30102EFD_/PSON80P330X560X165-14N.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/pulse oximeter.kicad_pcb
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/pulse oximeter.kicad_pro
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/pulse oximeter.kicad_sch
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ul_AP2112K-3-3TRG1/KiCADv6/2026-08-30_18-10-11.kicad_sym
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ul_AP2112K-3-3TRG1/KiCADv6/footprints.pretty/SOT_RG1_DIO-L.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ul_AP2112K-3-3TRG1/KiCADv6/footprints.pretty/SOT_RG1_DIO-M.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ul_AP2112K-3-3TRG1/KiCADv6/footprints.pretty/SOT_RG1_DIO.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ul_FS8205A/KiCADv6/2026-08-30_17-55-17.kicad_sym
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP-L.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP-M.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_001144/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP.kicad_mod
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_200315.zip
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_201432.zip
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_204056.zip
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_205016.zip
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-08-31_210028.zip
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-09-01_004015.zip
+.old/pulse oximeter/pulse oximeter-backups/pulse oximeter-2026-09-01_005214.zip
+.old/pulse oximeter/pulse oximeter.kicad_pcb
+.old/pulse oximeter/pulse oximeter.kicad_prl
+.old/pulse oximeter/pulse oximeter.kicad_pro
+.old/pulse oximeter/pulse oximeter.kicad_sch
+.old/pulse oximeter/ul_AP2112K-3-3TRG1/ImportGuides.html
+.old/pulse oximeter/ul_AP2112K-3-3TRG1/KiCADv6/2026-08-30_18-10-11.kicad_sym
+.old/pulse oximeter/ul_AP2112K-3-3TRG1/KiCADv6/footprints.pretty/SOT_RG1_DIO-L.kicad_mod
+.old/pulse oximeter/ul_AP2112K-3-3TRG1/KiCADv6/footprints.pretty/SOT_RG1_DIO-M.kicad_mod
+.old/pulse oximeter/ul_AP2112K-3-3TRG1/KiCADv6/footprints.pretty/SOT_RG1_DIO.kicad_mod
+.old/pulse oximeter/ul_AP2112K-3-3TRG1/KiCADv6/ImportGuide.html
+.old/pulse oximeter/ul_AP2112K-3-3TRG1/readme.txt
+.old/pulse oximeter/ul_FS8205A/ImportGuides.html
+.old/pulse oximeter/ul_FS8205A/KiCADv6/2026-08-30_17-55-17.kicad_sym
+.old/pulse oximeter/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP-L.kicad_mod
+.old/pulse oximeter/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP-M.kicad_mod
+.old/pulse oximeter/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP.kicad_mod
+.old/pulse oximeter/ul_FS8205A/KiCADv6/ImportGuide.html
+.old/pulse oximeter/ul_FS8205A/readme.txt
+.old/unused libs/ATMEGA328P-AU/ATMEGA328P-AU.kicad_sym
+.old/unused libs/ATMEGA328P-AU/ATMEGA328P-AU.step
+.old/unused libs/ATMEGA328P-AU/atmega328p.pretty/QFP80P900X900X120-32N.kicad_mod
+.old/unused libs/ATMEGA328P-AU/how-to-import.htm
+.old/unused libs/ATMEGA328P-AU/QFP80P900X900X120-32N.kicad_mod
+.old/unused libs/CH340C.pretty/SOIC127P600X180-16N.kicad_mod
+.old/unused libs/CH340C.pretty/Untitled.kicad_mod
+.old/unused libs/CH340C/CH340C.kicad_sym
+.old/unused libs/CH340C/CH340C.step
+.old/unused libs/CH340C/how-to-import.htm
+.old/unused libs/CH340C/SOIC127P600X180-16N.kicad_mod
+.old/unused libs/MAX30102EFD_.pretty/PSON80P330X560X165-14N.kicad_mod
+.old/unused libs/MAX30102EFD_/how-to-import.htm
+.old/unused libs/MAX30102EFD_/MAX30102EFD_.kicad_sym
+.old/unused libs/MAX30102EFD_/MAX30102EFD_.step
+.old/unused libs/MAX30102EFD_/PSON80P330X560X165-14N.kicad_mod
+.old/unused libs/ul_FS8205A/ImportGuides.html
+.old/unused libs/ul_FS8205A/KiCADv6/2026-08-30_17-55-17.kicad_sym
+.old/unused libs/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP-L.kicad_mod
+.old/unused libs/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP-M.kicad_mod
+.old/unused libs/ul_FS8205A/KiCADv6/footprints.pretty/SOT-23-6L_TCP.kicad_mod
+.old/unused libs/ul_FS8205A/KiCADv6/ImportGuide.html
+.old/unused libs/ul_FS8205A/readme.txt
+.old/pulse oximeter_old.kicad_sch
+.old/pulse oximeter_old.kicad_pcb
