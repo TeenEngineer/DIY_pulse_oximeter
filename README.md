@@ -1,5 +1,6 @@
 # DIY_pulse_oximeter
-Hello! I made this project just as a way to make medical equipment with cheaper components(while retaining quality of the measurements)
+Hello! I made this project just as a way to make medical equipment with cheaper components
+**DISCLAIMER!!! THIS IS NOT A TRUE MEDICAL DEVICE!**
 
 # Description
 The device uses MAX30102 breakout board(for easy drop in soldering) to measure pulse and SpO2, and the microcontroller is ESP32-C3 which offers Wi-Fi and Bluetooth capabilities that I will need because I'm planning to make an app for it too! This thing has a TP4056 charging board(not the module) to just drop it in and solder it, and AP2112K-3.3 for regulating and supplying 3.3 volts to the circuit.
